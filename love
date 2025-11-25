@@ -1,0 +1,8 @@
+gsap.top([cordWrapper, ribbon], {
+    opacity: 0,
+    duration: 0.7,
+    onComplete: () =＞ {
+      cordWrapper.style.display = "none";
+      ribbon.style.display = "none";
+    }
+  });
